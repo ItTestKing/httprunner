@@ -44,3 +44,4 @@ dist
 *.egg-info
 .python-version
 .pytest_cache
+.claude/settings.local.json
